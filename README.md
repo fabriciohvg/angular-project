@@ -57,3 +57,13 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Deployment
+
+Every push to `main` is built, tested and deployed to GitHub Pages by
+`.github/workflows/deploy.yml`. Pull requests are built and tested only.
+
+One-time setup: in the repository, go to **Settings → Pages** and set
+**Source** to **GitHub Actions**.
+
+The site is published at https://fabriciohvg.github.io/angular-project/
